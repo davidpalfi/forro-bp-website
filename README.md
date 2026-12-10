@@ -106,6 +106,4 @@ Run `npm run check` before pushing; it must pass. Structural changes record thei
 
 ## License
 
-The code is MIT-licensed. See [LICENSE](LICENSE).
-
-The license covers the code only. The site's design, texts, images, logos and the Forró Budapest name belong to Forró Budapest and aren't licensed for reuse.
+No license: all rights reserved. The site's design, texts, images, logos and the Forró Budapest name belong to Forró Budapest.
