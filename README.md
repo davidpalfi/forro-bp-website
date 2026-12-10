@@ -103,3 +103,9 @@ The Studio is deployed to Sanity by GitHub Actions when `studio/` changes on `ma
 ## Contributing
 
 Run `npm run check` before pushing; it must pass. Structural changes record their reasoning in `docs/DECISIONS.md` and changed behaviour in `docs/SPEC.md` in the same commit. Dependencies are pinned to exact versions; upgrade them deliberately.
+
+## License
+
+The code is MIT-licensed. See [LICENSE](LICENSE).
+
+The license covers the code only. The site's design, texts, images, logos and the Forró Budapest name belong to Forró Budapest and aren't licensed for reuse.
